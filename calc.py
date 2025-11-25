@@ -1,1 +1,6 @@
 print("Hello from calc.py")
+def add(a, b):
+    return a + b
+
+def mul(a, b):
+    return a * b
